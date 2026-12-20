@@ -8,7 +8,7 @@ The following figures compare restoration quality and model complexity on the SI
 
 **SID-Sony**
 
-![SID-Sony Performance Comparison](Figures/SID_quality_efficiency_Sony.png)
+![SID-Sony Performance Comparison](figures/SID_Sony_quality_efficiency.png)
 
 ### Code Availability
 
