@@ -1,6 +1,6 @@
-# CIPMamba: Conditioning Selective State-Space Modeling on Content and Illumination for Low-Light RAW-to-sRGB Restoration
+# CRG-Mamba: Retinex-Guided Selective State-Space Modeling for Low-Light RAW-to-sRGB Restoration
 
-CIPMamba is a two-stage framework for low-light RAW-to-sRGB image restoration. It incorporates content and illumination-related contexts into selective state-space modeling through joint prompt conditioning.
+CRG-Mamba is a two-stage Retinex-guided framework for low-light RAW-to-sRGB restoration. It integrates multi-scale reflectance-related features with content statistics to construct a joint prompt that explicitly conditions selective state-space parameter generation, thereby guiding state updates and readout.
 
 ### Performance Comparison
 
